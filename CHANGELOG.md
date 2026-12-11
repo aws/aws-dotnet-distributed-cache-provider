@@ -1,3 +1,10 @@
+## Release 2026-12-11
+
+### AWS.AspNetCore.DistributedCacheProvider (1.1.0)
+* Updated the AWS SDK for .NET dependencies to version 4.1
+* Added the net10.0 and net11.0 target frameworks
+* Updated dependencies to address known vulnerabilities
+
 ## Release 2026-10-27
 
 ### AWS.AspNetCore.DistributedCacheProvider (1.0.3)
